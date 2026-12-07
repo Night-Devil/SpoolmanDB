@@ -46,7 +46,7 @@
                 },
                 {
                     "name": "Light Blue",
-                    "hex": "7EC8E3"
+                    "hex": "42AAFF"
                 },
                 {
                     "name": "Yellow",
@@ -103,8 +103,9 @@
                 {
                     "name": "Transition",
                     "hexes": [
-                        "808080",
-                        "C0C0C0"
+                        "F48FB1",
+                        "FF8C1A",
+                        "A8F03C"
                     ],
                     "multi_color_direction": "longitudinal"
                 },
@@ -118,11 +119,11 @@
                 },
                 {
                     "name": "Silver",
-                    "hex": "C0C0C0"
+                    "hex": "B3B2AD"
                 },
                 {
                     "name": "Gray",
-                    "hex": "808080"
+                    "hex": "8E8E8C"
                 },
                 {
                     "name": "Blue",
@@ -150,7 +151,7 @@
                 },
                 {
                     "name": "Khaki",
-                    "hex": "C3B091"
+                    "hex": "8A8560"
                 },
                 {
                     "name": "Black",
@@ -345,7 +346,7 @@
                 },
                 {
                     "name": "Gray",
-                    "hex": "808080"
+                    "hex": "8E8E8C"
                 },
                 {
                     "name": "Blue",
@@ -365,7 +366,7 @@
                 },
                 {
                     "name": "Khaki",
-                    "hex": "C3B091"
+                    "hex": "8A8560"
                 },
                 {
                     "name": "Black",
@@ -577,7 +578,7 @@
                 },
                 {
                     "name": "Light Blue",
-                    "hex": "7EC8E3"
+                    "hex": "42AAFF"
                 },
                 {
                     "name": "Transparent Light Blue",
@@ -645,13 +646,14 @@
                 },
                 {
                     "name": "Transparent Fluorescent Orange",
-                    "hex": "FF8000AA"
+                    "hex": "FF7E1EAA"
                 },
                 {
                     "name": "Transition",
                     "hexes": [
-                        "808080",
-                        "C0C0C0"
+                        "F48FB1",
+                        "FF8C1A",
+                        "A8F03C"
                     ],
                     "multi_color_direction": "longitudinal"
                 },
@@ -673,11 +675,11 @@
                 },
                 {
                     "name": "Silver",
-                    "hex": "C0C0C0"
+                    "hex": "B3B2AD"
                 },
                 {
                     "name": "Gray",
-                    "hex": "808080"
+                    "hex": "8E8E8C"
                 },
                 {
                     "name": "Blue",
@@ -709,7 +711,7 @@
                 },
                 {
                     "name": "Khaki",
-                    "hex": "C3B091"
+                    "hex": "8A8560"
                 },
                 {
                     "name": "Black",
@@ -806,7 +808,7 @@
                 },
                 {
                     "name": "Transparent Fluorescent Orange",
-                    "hex": "FF8000AA"
+                    "hex": "FF7E1EAA"
                 },
                 {
                     "name": "Transparent Pink",
@@ -915,7 +917,7 @@
                 },
                 {
                     "name": "Gray",
-                    "hex": "808080"
+                    "hex": "8E8E8C"
                 },
                 {
                     "name": "Blue",
@@ -939,7 +941,7 @@
                 },
                 {
                     "name": "Khaki",
-                    "hex": "C3B091"
+                    "hex": "8A8560"
                 },
                 {
                     "name": "Black",
@@ -1011,7 +1013,7 @@
                 },
                 {
                     "name": "Gray",
-                    "hex": "808080"
+                    "hex": "8E8E8C"
                 },
                 {
                     "name": "Light Gray",
@@ -1019,7 +1021,7 @@
                 },
                 {
                     "name": "Khaki",
-                    "hex": "C3B091"
+                    "hex": "8A8560"
                 },
                 {
                     "name": "Brown",
@@ -1027,7 +1029,7 @@
                 },
                 {
                     "name": "Silver",
-                    "hex": "C0C0C0"
+                    "hex": "B3B2AD"
                 }
             ]
         },
@@ -1539,7 +1541,7 @@
                 },
                 {
                     "name": "Khaki",
-                    "hex": "C3B091"
+                    "hex": "8A8560"
                 },
                 {
                     "name": "Black",
@@ -1587,7 +1589,7 @@
                 },
                 {
                     "name": "Khaki",
-                    "hex": "C3B091"
+                    "hex": "8A8560"
                 },
                 {
                     "name": "Black",
