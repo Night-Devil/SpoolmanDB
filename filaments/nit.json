@@ -446,7 +446,7 @@
             "colors": [
                 {
                     "name": "Light Blue",
-                    "hex": "7EC8E3AA"
+                    "hex": "42AAFFAA"
                 },
                 {
                     "name": "Green",
@@ -582,7 +582,7 @@
                 },
                 {
                     "name": "Transparent Light Blue",
-                    "hex": "7EC8E3AA"
+                    "hex": "42AAFFAA"
                 },
                 {
                     "name": "Yellow",
@@ -788,7 +788,7 @@
             "colors": [
                 {
                     "name": "Transparent Light Blue",
-                    "hex": "7EC8E3AA"
+                    "hex": "42AAFFAA"
                 },
                 {
                     "name": "Transparent Fluorescent Yellow",
